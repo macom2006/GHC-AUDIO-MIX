@@ -165,3 +165,19 @@ A WING snapshot cannot change GoStream settings, so two things remain:
 This file trades clipping for a quieter stream. The complete fix is still the
 GoStream input: Line type, gain down, then the level handed back to the WING —
 at which point Matrix 5 comes back up in the next file.
+
+---
+
+# V29 — Matrix 5 at the level found at the desk
+
+After the GoStream inputs were reset (Type Dynamic — the unit offers only
+Dynamic and Condenser — Preamp −1, both mics on and panned), the Matrix 5 fader
+was set by ear and meter at the desk to **−30 dB**.
+
+`console/GHC BROADCAST V29.snap` is V28 with `/mtx/5/fdr` −40.08 → −30.0, so a
+snapshot recall no longer drags the stream feed back down. One value.
+
+Residual noise was still reported after this change. Isolation test given to
+the operator: mute Matrix 5 while monitoring the GoStream PGM on headphones —
+noise that stays is the GoStream input or cabling; noise that goes is open
+microphones in the mix.
