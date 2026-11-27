@@ -128,3 +128,40 @@ At a soundcheck, with the band playing its loudest chorus:
 
 A WING-LIVE SD-card recording of Matrix 5 from the same service as a stream
 download. Comparing the two shows exactly what the GoStream stage adds.
+
+---
+
+# V28 — the part of the fix a WING file can carry
+
+**File:** `console/GHC BROADCAST V28.snap` (built on V27). Five values.
+
+| | V27 | V28 |
+|---|---|---|
+| BC BAND → Bus 7 | 0.0 | **−4.0** |
+| BC VOX → Bus 7 | −5.0 | **−9.0** |
+| Inst Verb → Bus 7 | −1.0 | **−5.0** (tracks the band) |
+| Vox Verb → Bus 7 | −4.0 | **−8.0** (tracks the vocals) |
+| Matrix 5 STREAM fader | −32.08 | **−40.08** |
+
+At the GoStream input that is **music 12 dB lower, speech 8 dB lower**. Worship
+was overloading the input by roughly 7–10 dB, so the clipping should stop, and
+the worship/sermon gap closes by 4 dB.
+
+Stream-only: all 40 channels, the mains, the PA matrices, buses 1–12, every FX
+slot and the patch are identical, and the reverbs' house and wedge feeds are
+untouched. It also carries V21's Pastor low-end fix and V27's tape bypass.
+
+## What it cannot do, and what it costs
+
+A WING snapshot cannot change GoStream settings, so two things remain:
+
+- **The stream is still mono** until the GoStream pans are set (Mic 1 hard
+  left, Mic 2 hard right).
+- **The stream will be about 8 dB quieter, and the hiss does not drop with it.**
+  The hiss comes from the GoStream's input gain, which this file cannot reach.
+  Raise the GoStream's *output/master* level to bring the loudness back — not
+  its input gain.
+
+This file trades clipping for a quieter stream. The complete fix is still the
+GoStream input: Line type, gain down, then the level handed back to the WING —
+at which point Matrix 5 comes back up in the next file.
