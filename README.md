@@ -88,6 +88,7 @@ it isn't approved.
 | **52** | **[P16 Bank A, instruments first](docs/52-p16-instruments-first.md)** | **Instruments, then Pastor/House, then Dehil/Elsie, rest via stem — V25, load this** |
 | **53** | **[P16 Bank A, final order](docs/53-p16-final-order.md)** | **Kick, KIT MIX, Bass, Keys, Acoustic, E Gtr, then vocals — V26, load this** |
 | **54** | **[Stream clipping after V26](docs/54-stream-clipping-tape.md)** | **FX15 TAPE was the grit; pre-insert bypassed — V27, load this** |
+| **55** | **[Measured stream, 22 Nov service](docs/55-service-recording-2026-11-22.md)** | **Stream is mono, hard-clipping at the GoStream input, 36 dB S/N, worship 8.6 LU over sermon** |
 | — | [`tools/coupling_check.py`](tools/coupling_check.py) | Run before shipping any snapshot: finds dead-end buses, shared faders, wet/dry drift, duplicate inputs, wrong labels |
 | — | **[Ring-out procedure](checklists/ring-out-procedure.md)** | **Printable step-by-step for ringing out the wedges and mains, with a notch log** |
 | A1 | [X32/M32 mapping](docs/appendix-x32-m32-mapping.md) | If the desk is actually an X32, not a WING |
