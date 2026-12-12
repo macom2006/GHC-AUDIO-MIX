@@ -106,3 +106,49 @@ With Matrix 5 at −20 the desk sends 10 dB more, so the GoStream mic faders can
 sit 10 dB lower (−20) for the same stream loudness with about 10 dB less
 preamp hiss. Mic 1's preamp should come down from +10 to −1 to match Mic 2;
 after that, both inputs see roughly the level Mic 1 was already handling.
+
+---
+
+# Matrix 5 recordings, mic open and speech (desk clock 2026-12-11 22:21–22:22)
+
+USB recorder re-patched by the operator to Matrix 5, so these are the stream
+feed as it leaves the WING, post-fader.
+
+| | Mic open, nobody speaking | Speech |
+|---|---|---|
+| File | `R_20261211-222156.wav` (32 s) | `R_20261211-222232.wav` (30 s) |
+| Level | RMS −91.8 dBFS, peak −72.0 | −38.5 LUFS, RMS −42.0, peak −25.7 dBFS |
+| Stereo | mono | mono |
+| Mains hum | none | none |
+| Clipping | none | none |
+
+**Signal-to-noise at the WING output: about 54 dB** (speech at −37.9 dBFS in its
+loudest tenth against a −91.8 dBFS floor). The 22 Nov stream download measured
+36 dB. The difference is what the GoStream input stage costs.
+
+The floor's spectrum rises steadily toward 16 kHz (+12 dB against 1 kHz), which
+is converter and preamp noise at a negligible level, not room sound.
+
+An earlier 33 s Matrix 5 take (`R_20261211-221207.wav`) held only soft sustained
+keys peaking at −50 dBFS and was too quiet to assess.
+
+## Speech spectrum, and a correction to doc 55
+
+Relative to 1 kHz: 100 Hz −20.8, 160 Hz +1.9, 400 Hz +8.0, 630 Hz +4.4,
+2.5 kHz −6.1, 4 kHz −7.1, 6.3 kHz −11.9, 10 kHz −13.6.
+
+Doc 55 and the note under "STREAM 2" called the speech "dull" because it is
+6–15 dB down above 2.5 kHz. **That was the wrong yardstick.** Natural speech is
+not flat: its long-term spectrum falls by roughly 5 dB per octave above 1 kHz,
+which puts ordinary speech at about −5 dB at 2 kHz, −10 dB at 4 kHz and −15 dB
+at 8 kHz on this scale. Measured against that, the top end here is normal, and
+slightly bright at 4 kHz.
+
+What does deviate:
+
+- **Below 150 Hz: about 20 dB under a natural male voice.** This is the
+  channel's 165 Hz high-pass and is the real cause of "lacks lows".
+- **400 Hz: roughly 3 dB heavier than typical** in this take. One 30-second
+  take, so not acted on.
+
+No stream EQ change is made on this evidence.
