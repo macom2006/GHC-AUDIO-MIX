@@ -63,3 +63,46 @@ Matrix 5; Matrix 5 is fed only by Bus 7 and reaches only LCL 4/5.
 - **PC audio has two live paths to the house:** ch34 and AUX 8 both take USB-1
   and both feed Main 1. This is the duplicate from doc 28.
 - Two silent sends into Bus 11 (ch20 and AUX 7, both at −144) were left as found.
+
+---
+
+# STREAM 2 — Matrix 5 raised 10 dB to trade gain away from the GoStream
+
+**File:** `console/TONY GHC MARCH 2026 43 STREAM 2.snap` — STREAM with
+`/mtx/5/fdr` −30 → −20. One value.
+
+## The recording that prompted it
+
+`R_20261211-215558.wav`, 2 min 38 s, 24-bit, from the desk's USB recorder. In
+scene 43 that recorder is patched to Main 1, and the file predates the STREAM
+scene, so it is the **house mix**, not the stream.
+
+| | |
+|---|---|
+| Content | one voice speaking |
+| Level | −38.9 LUFS, peak −23.4 dBFS, nothing near full scale |
+| Stereo | mono (side 59 dB under mid) |
+| Floor in the gaps | **−81.6 dBFS** |
+| Mains hum | none (60/120/180 Hz within 6 dB of the floor) |
+| Tone | −18 dB at 100 Hz, −8 dB at 2.5–4 kHz, −16 dB at 8 kHz against 1 kHz |
+
+The console's own output is clean. Together with the mute test (hiss remains
+with Matrix 5 muted, goes when the GoStream mic faders drop to −20) this places
+the stream hiss in the GoStream microphone inputs.
+
+## GoStream state in the accompanying screenshot
+
+Mic 1 preamp **+10**, Mic 2 preamp **−1**; both Dynamic (XLR), both on, panned
+hard left and right, faders −10.17, meters around −20; PGM fader −8.71, limiter
+on at −3.
+
+Correction: earlier notes read the red bar under the GoStream meters as a clip
+light. It is lit on every channel that is switched on and grey on those that
+are off, so it most likely marks a live channel, not clipping.
+
+## The trade
+
+With Matrix 5 at −20 the desk sends 10 dB more, so the GoStream mic faders can
+sit 10 dB lower (−20) for the same stream loudness with about 10 dB less
+preamp hiss. Mic 1's preamp should come down from +10 to −1 to match Mic 2;
+after that, both inputs see roughly the level Mic 1 was already handling.
